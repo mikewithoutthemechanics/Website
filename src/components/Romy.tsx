@@ -119,6 +119,10 @@ export default function Romy() {
             One brain. Five agents. Infinite capability.
           </motion.p>
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9, duration: 0.8 }}
+            style={{ fontSize: 'clamp(13px, 1.5vw, 15px)', lineHeight: 1.6, color: 'rgba(255,255,255,0.35)', maxWidth: 520, margin: '0 auto 8px', fontWeight: 300, fontStyle: 'italic', textShadow: '0 1px 8px rgba(0,0,0,0.3)' }}>
+            Romy: built for business. Backed by brilliance.
+          </motion.p>
+          <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.0, duration: 0.8 }}
             style={{ fontSize: 'clamp(15px, 2vw, 17px)', lineHeight: 1.6, color: 'rgba(255,255,255,0.5)', maxWidth: 520, margin: '0 auto 40px', fontWeight: 300, textShadow: '0 1px 8px rgba(0,0,0,0.3)' }}>
             Romy orchestrates specialist AI agents to deliver real work — research, code, analysis, writing — from a single conversation.
           </motion.p>
@@ -146,7 +150,7 @@ export default function Romy() {
             { value: '<2min', label: 'Average response' },
             { value: '24/7', label: 'Always available' },
           ].map((stat, i) => (
-            <motion.div key={i} initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }} style={{ textAlign: 'center' }}>
+            <motion.div key={i} initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.15, duration: 0.5 }} style={{ textAlign: 'center' }}>
               <span style={{ display: 'block', fontSize: 28, fontWeight: 800, color: '#3AAFA9', fontFamily: "'Space Grotesk', sans-serif" }}>{stat.value}</span>
               <span style={{ fontSize: 11, color: 'rgba(255,255,255,0.3)', letterSpacing: '0.1em', textTransform: 'uppercase' }}>{stat.label}</span>
             </motion.div>
@@ -174,7 +178,7 @@ export default function Romy() {
               { step: '03', icon: Workflow, title: 'Romy Works', desc: 'Delegates, builds, and checks quality along the way.' },
               { step: '04', icon: Zap, title: 'You Review', desc: 'Polished output, ready to ship. Request changes or approve.' },
             ].map((s, i) => (
-              <motion.div key={s.step} initial={{ opacity: 0, x: i % 2 === 0 ? -30 : 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1, duration: 0.5, ease }}
+              <motion.div key={s.step} initial={{ opacity: 0, x: i % 2 === 0 ? -30 : 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.25, duration: 0.6, ease }}
                 style={{ display: 'flex', gap: 20, padding: 24, borderRadius: 16, background: '#fff', border: '1px solid rgba(13,16,23,0.06)', alignItems: 'center' }}>
                 <div style={{ width: 44, height: 44, borderRadius: 12, flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'rgba(58,175,169,0.08)' }}>
                   <s.icon size={18} color="#3AAFA9" />
@@ -345,8 +349,8 @@ export default function Romy() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 24 }}>
             {[
               { name: 'Starter', price: 'R499', period: '/mo', desc: 'For individuals getting started', features: ['1 workspace', '3 agents', '50 tasks/month', 'Email support'], highlight: false },
-              { name: 'Pro', price: 'R2,499', period: '/mo', desc: 'For teams that need more', features: ['5 workspaces', 'All agents', 'Unlimited tasks', 'Priority support', 'Custom integrations'], highlight: true },
-              { name: 'Enterprise', price: 'Custom', period: '', desc: 'For organizations at scale', features: ['Unlimited everything', 'Dedicated agent', 'SLA-backed support', 'On-premise option', 'Custom training'], highlight: false },
+              { name: 'Pro', price: 'R2499', period: '/mo', desc: 'For teams that need more', features: ['5 workspaces', 'All agents', 'Unlimited tasks', 'Priority support', 'Custom integrations'], highlight: true },
+              { name: 'Enterprise', price: 'Contact us', period: '', desc: 'For organizations at scale', features: ['Unlimited everything', 'Dedicated agent', 'SLA-backed support', 'On-premise option', 'Custom training'], highlight: false },
             ].map((plan, i) => (
               <motion.div key={plan.name} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1, duration: 0.6 }}
                 style={{
@@ -399,7 +403,7 @@ export default function Romy() {
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
             {[
-              { q: 'How is Romy different from ChatGPT?', a: 'ChatGPT is a single model. Romy orchestrates 5+ specialist agents that each excel at their domain. You get better results because each agent is focused on one thing.' },
+              { q: 'How is Romy different from ChatGPT?', a: 'ChatGPT is a single model. Romy orchestrates five specialist agents that each excel at their domain. You get better results because each agent is focused on one thing.' },
               { q: 'Do I need to train it?', a: 'No. Romy learns your preferences through use. The more you use it, the better it gets at anticipating what you need.' },
               { q: 'What tools does it integrate with?', a: 'Gmail, Slack, Notion, Supabase, Google Sheets, GitHub, Stripe, WhatsApp, and more. If you use it, Romy probably connects to it.' },
               { q: 'Is my data safe?', a: 'Yes. All data is encrypted in transit and at rest. We never train on your data. You can delete everything at any time.' },

@@ -16,6 +16,256 @@ export interface Post {
 
 const posts: Post[] = [
   {
+    slug: "ai-is-making-junior-developers-dangerous",
+    title: "AI Is Making Junior Developers Dangerous (And That's a Problem)",
+    excerpt: "AI code completion means junior devs can ship more — but it also means they can ship garbage faster than ever. Here's why the real skill is knowing what's wrong.",
+    date: "7 April 2026",
+    readTime: "5 min",
+    tag: "Software Development",
+    content: `We hired a junior developer last year. Good fundamentals, solid understanding of React, decent at problem-solving. Six months ago, they'd have been happy to get a code review every few days.
+
+Now? They ship code that looks like it was written by a senior. Clean syntax. Proper patterns. Even some TypeScript generics.
+
+The problem? They don't understand half of what they're shipping.
+
+AI code completion tools — Cursor, GitHub Copilot, Windsurf — have compressed the gap between "can write code" and "understands code." A junior developer can now produce output that looks indistinguishable from something written by someone with 5 years of experience.
+
+That's the danger.
+
+The value of a senior developer was never about writing code. It was about knowing when code is wrong, why it's wrong, and what to do instead. The senior developer catches the edge cases, the security flaws, the performance bottlenecks, the architectural decisions that bite you in 6 months.
+
+Now junior developers ship code that looks great but has:
+- Subtle security vulnerabilities the AI didn't flag
+- Performance issues that won't show up until you're at scale
+- Architectural decisions that make future changes painful
+- Dependencies that will break in 6 months without anyone noticing
+
+The AI doesn't know your codebase's quirks. It doesn't know your team's conventions. It doesn't know the business logic that makes your app behave differently from a generic example.
+
+The developers who thrive with AI aren't the ones who use it most. They're the ones who can review what AI produces — who can spot the subtly wrong code, ask the right questions, and guide the AI toward better solutions.
+
+That's the skill that's becoming rare. Not "can you write code." Can you judge code?
+
+The junior developers who learn this will skip ahead of their peers. The ones who just trust the AI will produce a lot of impressive-looking output that costs more to fix than it did to build.
+
+AI made developers more productive. It also made it harder to tell the good ones from the dangerous ones.`
+  },
+  {
+  {
+    slug: "ai-overwhelm-smes-real-talk",
+    title: "The AI Overwhelm Is Real — And Most 'Experts' Aren't Helping",
+    excerpt: "Every week someone tells an SME owner they 'need AI.' Nobody explains what that actually means. Here's the honest conversation most people are too afraid to have.",
+    date: "6 April 2026",
+    readTime: "5 min",
+    tag: "SME & AI",
+    content: `Every SME owner we've talked to in the last six months has the same look when AI comes up. Not excitement. Not fear. Exhaustion.
+
+"Everyone keeps telling me I need AI. Nobody tells me what for."
+
+That's the problem. The AI industry has convinced itself that every business needs AI, without bothering to explain which problems AI actually solves. The result? SME owners feel behind, confused, and wisely skeptical.
+
+Let's be honest about what AI actually does well for most SMEs:
+
+It automates stuff that's repetitive. Not "exciting" work — the stuff that's boring enough that your team makes mistakes doing it. Parsing invoices, responding to common questions, scheduling, data entry. That's where AI earns its keep.
+
+It analyses data you already have. Most SMEs have data scattered across QuickBooks, their CRM, WhatsApp, and half a dozen spreadsheets. AI can make sense of it. But only if the data exists and is somewhat organized.
+
+It handles customer queries at scale. Not "complex" queries — the ones that are the same question asked 50 times a day. "Where's my order?" "What are your hours?" "Do you have this in stock?"
+
+What AI doesn't do:
+
+It doesn't fix a broken business model. If your fundamentals are wrong, AI just automulates your failure faster.
+
+It doesn't replace human judgment on important decisions. AI can suggest, but the owner still decides.
+
+It doesn't work without structure. If your processes are chaos, AI will just automate chaos with extra steps.
+
+Here's the uncomfortable truth: most SME owners don't need an AI strategy. They need to fix 2-3 operational problems that are costing them time and money. If AI helps with those, great. If not, don't force it.
+
+The best SMEs we've worked with didn't adopt AI because it was trendy. They adopted it because they had a specific pain point — too much admin, too many missed follow-ups, too much data entry — and AI happened to solve it.
+
+Start with the problem. Not the technology.`
+  },
+  {
+    slug: "r5000-automation-beat-r500000-build",
+    title: "The R5,000 Automation That Beat Our R500,000 Build",
+    excerpt: "We spent half a million on custom software for a client. Then we built a R5,000 n8n workflow that did the same thing. Here's what we learned.",
+    date: "5 April 2026",
+    readTime: "6 min",
+    tag: "Business & Automation",
+    content: `We built a R500,000 custom software platform for a healthcare clinic in Johannesburg. Twelve months of development, three developers, two missed deadlines, and one client who eventually asked: "Can you just make it send WhatsApp reminders like my personal phone does?"
+
+We could have told them it was more complex than that. Instead, we listened.
+
+Within two weeks, we built an n8n workflow that:
+- Pulled appointment data from their existing calendar
+- Sent WhatsApp reminders 24 hours and 2 hours before each slot
+- Handled confirmations and cancellations automatically
+- Re-booked no-shows from a waiting list
+
+Total cost: R5,000 (including our time to set it up).
+
+The R500,000 platform still exists. It's great for reporting, inventory, billing, all the things custom software does well. But the feature that actually changed the clinic's daily operations — the thing that stopped 40% of their no-shows — cost 1% of the original build.
+
+This isn't a story about choosing cheap over expensive. It's about choosing the right tool for the right problem.
+
+The clinic didn't need a new system. They needed less friction in an existing workflow. That's what most SMEs need. Not another platform. Not another login. Just less manual work on the tools they already have.
+
+The R500,000 build wasn't a waste. It handled what it needed to handle. But if we'd started with the R5,000 workflow, we'd have solved the immediate pain faster, proved value sooner, and built the bigger system around what actually mattered.
+
+Start small. Solve real problems. Then build around the solution.`
+  },
+  {
+    slug: "ai-search-engine-optimisation-ao",
+    title: "AI Search Engine Optimisation: The New Rules Most SMEs Don't Know About",
+    excerpt: "When users search on ChatGPT and Perplexity instead of Google, traditional SEO stops working. Here's how to get found in the AI era.",
+    date: "4 April 2026",
+    readTime: "5 min",
+    tag: "AI & SEO",
+    content: `Your SEO strategy probably looks like: keywords, backlinks, meta tags, page speed. All valid — but increasingly irrelevant for a growing chunk of your potential customers.
+
+The shift is happening fast. "Where can I get a birthday cake in Cape Town?" is no longer just a Google search. It's a question asked to ChatGPT, Claude, Perplexity, Apple's AI, Google AI Overview, and dozens of others. Each answer is different. Each answer determines whether your business exists for that user.
+
+Traditional SEO optimised for Googlebot. AI SEO optimises for AI agents.
+
+Here's what matters now:
+
+Clear, direct answers. Not keyword-stuffed paragraphs. If someone asks "what's the best accounting software for a small construction company," the AI reads your content and extracts an answer. Make that easy. Write the question, then write the answer directly below it.
+
+Citations and authority. AI agents reference sources. If your content appears in industry publications, gets mentioned by other businesses, or appears in structured data — you're more likely to be quoted. Build mentions, not just links.
+
+Structured content wins. FAQs, numbered lists, clear headings. The AI needs to find the specific answer inside your page. Don't hide it in a wall of text.
+
+Location still matters — differently. Rather than "near me" searches, users ask AI "accountant in Durban who handles restaurants." Your Google Business profile, your service pages, your about page — they all get read as a package. Make sure they agree on what you do.
+
+The SMEs that figure this out first will have a massive advantage. While competitors are still obsessing over meta descriptions, you'll be getting recommended by the AI your customers actually ask.`
+  },
+  {
+    slug: "why-south-african-tech-matters",
+    title: "Why South African Tech Companies Are About to Have a Moment",
+    excerpt: "Global VCs are finally paying attention to SA startups. Here's why the next decade belongs to local tech.",
+    date: "3 April 2026",
+    readTime: "5 min",
+    tag: "South Africa & Tech",
+    content: `South Africa has always had the talent. The problem was the market — too small for global players to care about, too formal for local startups to access easily.
+
+That's changing fast.
+
+Stripe, Uber, Amazon, and Microsoft have all set up or expanded operations in Cape Town and Johannesburg over the past three years. Not as charity — because the talent pool is real, and the opportunity is real.
+
+But here's what's more interesting: the problems South African businesses solve are increasingly universal. A fintech solution built for a township spaza shop has more in common with emerging markets across Africa than it does with a Silicon Valley startup solving parking meter problems.
+
+The R&D tax incentive is pulling global companies to set up R&D centres locally. The remote work revolution means South African developers are now on global payrolls, building global products, from home. The rand's weakness makes local teams cost-effective without sacrificing quality.
+
+We're seeing a new generation of SA founders who:
+- Think globally from day one
+- Build for African problems that have global parallels
+- Use modern tools (AI, no-code, cloud) to move faster than legacy competitors
+- Understand both corporate and township markets
+
+The opportunity isn't about becoming the next "African Silicon Valley." It's about the fact that South African teams understand markets, languages, and infrastructures that the rest of the world is just starting to figure out.
+
+The next wave of South African tech companies won't just be "good for South Africa." They'll be genuinely good. And the world is starting to notice.`
+  },
+  {
+    slug: "custom-software-is-dead-long-live-custom-software",
+    title: "Custom Software Is Dead. Long Live Custom Software.",
+    excerpt: "The phrase 'custom software' means something different now than it did five years ago. Here's the new reality.",
+    date: "2 April 2026",
+    readTime: "5 min",
+    tag: "Software Development",
+    content: `When someone says "we need custom software," they usually mean one of three things:
+
+1. "We need something that doesn't exist." (Usually wrong — it exists, they just haven't found it.)
+2. "We need our existing tools to talk to each other." (Usually right, usually underestimating how much this matters.)
+3. "We need to replace a broken process with something that actually works." (Almost always right, and almost always the real problem.)
+
+The issue isn't that custom software is bad. It's that "custom software" has become code for "expensive, slow, and risky." And for most SMEs, the alternative — generic SaaS — is either too rigid, too expensive per user, or too much overhead for what they actually need.
+
+The new sweet spot is composable: take existing tools, connect them with workflows, add AI where it helps, and build only what genuinely doesn't exist.
+
+A logistics company doesn't need a custom fleet management system. They need their QuickBooks to talk to their WhatsApp, their GPS tracker to feed their invoices, and an AI to handle "where's my delivery" queries.
+
+That's not a R2 million build. That's a R50,000 integration with some automation on top.
+
+The best developers today aren't the ones who can build anything. They're the ones who know when not to build. Who can look at a business problem, identify the 10% that's actually unique, and solve that — while leveraging the 90% that already exists.
+
+Custom software isn't dead. The idea that you need to build everything from scratch — that's what died.`
+  },
+  {
+    slug: "ai-assistants-not-replacements",
+    title: "AI Won't Replace Your Staff. The Staff Who Use AI Will Replace Those Who Don't.",
+    excerpt: "The threat isn't unemployment. It's irrelevance. Here's why the AI revolution favour the curious.",
+    date: "1 April 2026",
+    readTime: "5 min",
+    tag: "AI & Work",
+    content: `Every technological revolution follows the same pattern: the people who adopt it get more productive, the people who resist get displaced, and everyone else spends time arguing about whether it's real.
+
+We're in that argument phase with AI right now.
+
+The difference with AI compared to previous tech shifts is speed. The printing press took centuries to change education. The internet took a decade to change retail. AI is changing both in months.
+
+But here's what's often missed: AI isn't replacing jobs. It's replacing tasks. And the people who understand that — who can identify which parts of their work are repetitive, structured, and automatable — are already ahead.
+
+A junior accountant who uses AI to draft reconciliation reports while they focus on exception handling is worth three of someone doing it manually. A salesperson using AI to research prospects before every call is beating the one who winges it. A developer using AI to scaffold code is shipping faster than the one who types everything from scratch.
+
+This isn't about being "techy." It's about being curious. The staff member who asks "can AI help with this?" every week is already ahead of the one who thinks AI is either magic or a gimmick.
+
+For SMEs, this is actually good news. You don't have the budget to hire more staff. But you can invest in making your existing staff better. One afternoon of AI training, combined with access to the right tools, can transform output more than any hiring decision.
+
+The companies that thrive won't be the ones with the most AI. They'll be the ones whose people use AI the most effectively. And that starts with curiosity, not fear.`
+  },
+  {
+    slug: "the-integration-economy",
+    title: "The Integration Economy: Why Your Next R100K Should Go to Connecting Tools, Not Buying New Ones",
+    excerpt: "Most SMEs have 10-15 tools that don't talk to each other. That's where the ROI is.",
+    date: "31 March 2026",
+    readTime: "5 min",
+    tag: "Business & Automation",
+    content: `QuickBooks, Salesforce, HubSpot, Mailchimp, Shopify, WhatsApp Business, Google Workspace, Xero, Pipedrive, Zoho, CRM, accounting, email, e-commerce, support — the average SME has tools scattered everywhere.
+
+Each one solves a problem. None of them talk to each other.
+
+The result: manual data entry, duplicated effort, sync errors, and decision-making based on incomplete data. Your sales team updates Salesforce while your accounts team lives in Xero, and your marketing team swears by different numbers from Mailchimp.
+
+Here's the uncomfortable truth: you probably don't need another tool. You need your existing tools to share data.
+
+An integration economy works like this:
+- When a deal closes in your CRM, the invoice is auto-generated in your accounting software
+- When a payment clears, the deal is marked as won and the customer is sent onboarding materials
+- When a customer submits a support ticket, their full history (from sales, billing, and previous tickets) is available to the support agent instantly
+
+None of this requires custom development. It requires understanding your tools, knowing what APIs and integrations exist, and building the bridges.
+
+The ROI is immediate and measurable. Time saved on manual entry. Errors eliminated from duplicated data. Decisions made faster from real-time visibility.
+
+The next R100K you spend on technology should go to connecting what you already have — not buying more things that will also become islands.`
+  },
+  {
+    slug: "no-code-revolution-south-africa",
+    title: "The No-Code Revolution Is Quietly Fixing South African Businesses",
+    excerpt: "You don't need a developer to automate your business. You need to know which tools to use.",
+    date: "30 March 2026",
+    readTime: "5 min",
+    tag: "No-Code & Automation",
+    content: `There's a quiet revolution happening in SMEs across South Africa. It's not happening in boardrooms or tech conferences. It's happening in back offices, spaza shops, and agency owners' spare bedrooms — where someone discovered that they can build what they need without writing code.
+
+Tools like Make (formerly Integromat), n8n, Zapier, Bubble, and Glide have changed the equation. The question is no longer "can we afford to build this?" It's "can we afford not to?"
+
+A Cape Town marketing agency uses Glide to track client deliverables — no developer needed, R2,000/month instead of R20,000 for custom development. A Durban logistics company uses n8n to auto-process WhatsApp orders into their dispatch system, cutting order processing time from 45 minutes to 3 minutes. A Johannesburg consultancy uses Airtable to manage their entire pipeline, from lead to invoice, for the cost of a Netflix subscription.
+
+The key isn't the tool. It's knowing which tool fits which problem.
+
+- Automations (data moving between apps): Make, n8n, Zapier
+- Internal tools (dashboards, tracking, simple databases): Glide, Airtable, Softr
+- Customer-facing apps (portals, client areas): Bubble, FlutterFlow
+- Workflow management (approvals, pipelines): Notion, ClickUp, Smartsheet
+
+Most SMEs don't need a developer. They need someone who can look at their process, identify the bottlenecks, and map them to the right tool.
+
+That's the real opportunity. Not teaching everyone to code — teaching them that they already have the power to solve their own problems.`
+  },
+  {
     slug: "your-next-customer-wont-visit-your-website",
     title: "Your Next Customer Won't Visit Your Website — An AI Agent Will",
     excerpt: "AI agents are starting to shop, compare, and shortlist businesses on behalf of users. If your business isn't machine-readable, you're invisible.",

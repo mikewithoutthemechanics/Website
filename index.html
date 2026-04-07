@@ -14,7 +14,7 @@
     <meta property="og:description" content="Leaders in software. Experts in intelligence. We build custom software, AI agents, integrations, and automated workflows." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://agentcy.co.za" />
-    <meta property="og:image" content="https://agentcy.co.za/og.png" />
+    <meta property="og:image" content="https://agentcy.co.za/og.svg" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -24,6 +24,59 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Structured Data - Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Agentcy",
+      "url": "https://agentcy.co.za",
+      "description": "Custom software, AI agents, integrations, and automated workflows for businesses.",
+      "logo": "https://agentcy.co.za/favicon.svg",
+      "sameAs": [
+        "https://twitter.com/agentcycoza"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+27-XXX-XXX-XXXX",
+        "contactType": "sales",
+        "areaServed": "ZA",
+        "availableLanguage": "English"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ZA",
+        "addressLocality": "South Africa"
+      }
+    }
+    </script>
+
+    <!-- Structured Data - Website -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Agentcy",
+      "url": "https://agentcy.co.za",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://agentcy.co.za/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- Structured Data - Blog -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Agentcy Blog",
+      "description": "Insights on AI, automation, and software for South African SMEs",
+      "url": "https://agentcy.co.za/blog"
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>

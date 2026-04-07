@@ -27,15 +27,17 @@ export default function Team() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-20">
-          <motion.h2
+          <motion.div
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.75, ease }}
-            className="text-[clamp(3rem,8vw,6rem)] font-bold tracking-tighter leading-[0.9]"
           >
-            Agentcy's<br />Team
-          </motion.h2>
+            <h2 className="text-[clamp(3rem,8vw,6rem)] font-bold tracking-tighter leading-[0.9]">
+              Agentcy's<br />Team
+            </h2>
+            <p className="text-gray-400 text-sm mt-2">Based in — Cape Town, South Africa</p>
+          </motion.div>
           <motion.div
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -53,18 +55,18 @@ export default function Team() {
           </motion.div>
         </div>
 
-        {/* Team Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-5 md:gap-6">
+        {/* Team Grid - stacked vertically, non-cropped images */}
+        <div className="grid grid-cols-1 gap-6">
           {team.map((member, i) => (
             <motion.div
               key={i}
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: i * 0.08, ease }}
+              transition={{ duration: 0.6, delay: i * 0.1, ease }}
               className="flex flex-col group cursor-pointer"
             >
-              <div className="aspect-square md:aspect-[3/4] rounded-2xl md:rounded-3xl overflow-hidden bg-gray-100 mb-4">
+              <div className="aspect-[4/3] rounded-2xl overflow-hidden bg-gray-100 mb-4">
                 <img
                   src={member.img}
                   alt={member.name}
